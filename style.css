@@ -1,0 +1,47 @@
+/* static/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif; /* A clean, modern sans-serif font */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle transitions for hover effects */
+.transition-all {
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 200ms;
+}
+
+/* Custom scrollbar for better aesthetics (optional) */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background-color: rgba(156, 163, 175, 0.5); /* gray-400 with opacity */
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(107, 114, 128, 0.7); /* gray-500 with opacity */
+}
+.dark ::-webkit-scrollbar-thumb {
+    background-color: rgba(75, 85, 99, 0.5); /* slate-600 with opacity */
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(55, 65, 81, 0.7); /* slate-700 with opacity */
+}
+
+/* Specific card enhancements can be done with Tailwind, but if needed: */
+.card-hover-effect {
+    @apply hover:shadow-xl hover:border-blue-500 dark:hover:border-blue-400;
+}
+
+/* Ensure Font Awesome icons are vertically aligned if needed */
+.fas, .far, .fal, .fad, .fab {
+    vertical-align: -0.125em;
+}
