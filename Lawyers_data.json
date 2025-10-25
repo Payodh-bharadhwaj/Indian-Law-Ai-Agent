@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Adv. Priya Sharma",
+    "specialization": "Criminal Defense, Bail Applications",
+    "experience": "12 years",
+    "contact": "priya.sharma.law@email.com",
+    "image_icon": "fas fa-user-tie"
+  },
+  {
+    "name": "Adv. Arjun Singh",
+    "specialization": "Civil Litigation, Property Disputes",
+    "experience": "18 years",
+    "contact": "arjun.singh.adv@email.com",
+    "image_icon": "fas fa-user-tie"
+  },
+  {
+    "name": "Adv. Sneha Reddy",
+    "specialization": "Family Law, Divorce, Child Custody",
+    "experience": "10 years",
+    "contact": "snehareddy.legal@email.com",
+    "image_icon": "fas fa-user-tie"
+  },
+  {
+    "name": "Adv. Vikram Chauhan",
+    "specialization": "Corporate Law, Mergers & Acquisitions",
+    "experience": "20 years",
+    "contact": "vikram.chauhan@lawfirm.com",
+    "image_icon": "fas fa-user-tie"
+  },
+  {
+    "name": "Adv. Aisha Khan",
+    "specialization": "Cyber Law, Intellectual Property",
+    "experience": "8 years",
+    "contact": "aisha.khan.legal@email.com",
+    "image_icon": "fas fa-user-tie"
+  }
+]
